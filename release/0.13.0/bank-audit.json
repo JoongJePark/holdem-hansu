@@ -1,0 +1,9 @@
+{
+  "decisions": 750,
+  "roots": 9,
+  "checkedSolves": 54,
+  "checkedDecisions": 750,
+  "checkedExplanations": 750,
+  "passed": true,
+  "scope": "Declared six solves per decision; no full-game certification"
+}
